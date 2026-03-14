@@ -1,5 +1,11 @@
 # svelte
 
+## 5.53.13
+
+### Patch Changes
+
+- fix: discard batches made obsolete by commit ([#17934](https://github.com/sveltejs/svelte/pull/17934))
+
 ## 5.53.12
 
 ### Patch Changes
